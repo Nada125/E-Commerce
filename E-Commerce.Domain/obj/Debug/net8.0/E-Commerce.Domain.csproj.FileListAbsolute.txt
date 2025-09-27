@@ -1,0 +1,11 @@
+D:\GDG\GDG Backend Nada Ali Hassan\API\Task\GDG.Solution\E-Commerce.Domain\bin\Debug\net8.0\E-Commerce.Domain.deps.json
+D:\GDG\GDG Backend Nada Ali Hassan\API\Task\GDG.Solution\E-Commerce.Domain\bin\Debug\net8.0\E-Commerce.Domain.dll
+D:\GDG\GDG Backend Nada Ali Hassan\API\Task\GDG.Solution\E-Commerce.Domain\bin\Debug\net8.0\E-Commerce.Domain.pdb
+D:\GDG\GDG Backend Nada Ali Hassan\API\Task\GDG.Solution\E-Commerce.Domain\obj\Debug\net8.0\E-Commerce.Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\GDG\GDG Backend Nada Ali Hassan\API\Task\GDG.Solution\E-Commerce.Domain\obj\Debug\net8.0\E-Commerce.Domain.AssemblyInfoInputs.cache
+D:\GDG\GDG Backend Nada Ali Hassan\API\Task\GDG.Solution\E-Commerce.Domain\obj\Debug\net8.0\E-Commerce.Domain.AssemblyInfo.cs
+D:\GDG\GDG Backend Nada Ali Hassan\API\Task\GDG.Solution\E-Commerce.Domain\obj\Debug\net8.0\E-Commerce.Domain.csproj.CoreCompileInputs.cache
+D:\GDG\GDG Backend Nada Ali Hassan\API\Task\GDG.Solution\E-Commerce.Domain\obj\Debug\net8.0\E-Commerce.Domain.dll
+D:\GDG\GDG Backend Nada Ali Hassan\API\Task\GDG.Solution\E-Commerce.Domain\obj\Debug\net8.0\refint\E-Commerce.Domain.dll
+D:\GDG\GDG Backend Nada Ali Hassan\API\Task\GDG.Solution\E-Commerce.Domain\obj\Debug\net8.0\E-Commerce.Domain.pdb
+D:\GDG\GDG Backend Nada Ali Hassan\API\Task\GDG.Solution\E-Commerce.Domain\obj\Debug\net8.0\ref\E-Commerce.Domain.dll
